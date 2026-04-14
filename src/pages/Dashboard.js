@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Package, ClipboardList, ListChecks, TrendingUp, Truck, CheckCircle,
-  Clock, XCircle, ArrowRight, MapPin, DollarSign, Users, Activity,
+  Package, ClipboardList, ListChecks, Truck, CheckCircle,
+  Clock, XCircle, ArrowRight, MapPin, DollarSign, Activity,
 } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import { useAuth } from '../context/AuthContext';

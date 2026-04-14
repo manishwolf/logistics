@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Truck, MapPin, Clock, CheckCircle, Package, Navigation } from 'lucide-react';
+import { Search, Truck, MapPin, Clock, CheckCircle, Navigation } from 'lucide-react';
 import { useData } from '../context/DataContext';
 
 const STATUS_STEPS = {

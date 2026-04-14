@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { User, Mail, Building2, Shield, Save, LogOut, Truck } from 'lucide-react';
+import { User, Mail, Building2, Shield, Save, LogOut } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import { useData } from '../context/DataContext';

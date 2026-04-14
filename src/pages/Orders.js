@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Plus, Search, Eye, Edit, Trash2, ClipboardList, Phone, Mail } from 'lucide-react';
+import { Plus, Search, Eye, Edit, Trash2, ClipboardList, Mail } from 'lucide-react';
 import { useData } from '../context/DataContext';
 
 const STATUS_COLORS = {

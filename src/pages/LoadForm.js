@@ -4,16 +4,6 @@ import { ArrowLeft, Save, Truck, MapPin, Calendar, DollarSign, User, FileText } 
 import { useData } from '../context/DataContext';
 import { useAuth } from '../context/AuthContext';
 
-const US_STATES = [
-  'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut',
-  'Delaware', 'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana', 'Iowa',
-  'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Massachusetts', 'Michigan',
-  'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire',
-  'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma',
-  'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee',
-  'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming',
-];
-
 const CARRIERS = [
   'Unassigned', 'Swift Transport', 'J.B. Hunt Transport', 'Werner Enterprises',
   'Schneider National', 'Old Dominion Freight', 'XPO Logistics', 'Estes Express',
@@ -44,6 +34,7 @@ export default function LoadForm() {
       if (load) setForm(load);
       else navigate('/loads');
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
   const handle = (e) => {

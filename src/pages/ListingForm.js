@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Save, Car, MapPin, DollarSign, FileText, Tag } from 'lucide-react';
+import { ArrowLeft, Save, Car, MapPin, DollarSign, FileText } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import { useAuth } from '../context/AuthContext';
 
@@ -29,6 +29,7 @@ export default function ListingForm() {
       if (listing) setForm(listing);
       else navigate('/listings');
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
   const handle = (e) => {
